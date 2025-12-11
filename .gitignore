@@ -1,0 +1,4 @@
+node_modules/
+fontend/node_modules/
+dist/
+frontend/dist
